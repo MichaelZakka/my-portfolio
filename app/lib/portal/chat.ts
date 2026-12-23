@@ -30,7 +30,6 @@ export function layoutThread<T extends ThreadMessage>(messages: T[], senderKey: 
   });
 }
 
-/** Up to two initials for an avatar ("Michael Zakka" → "MZ", "سارة" → "س"). */
 export function initials(name: string): string {
   const words = name.trim().split(/[\s@._-]+/).filter(Boolean);
   return words
